@@ -1,0 +1,24 @@
+/* Simple styles for the sorter control panel */
+#cses-sorter-panel {
+  position: fixed;
+  top: 80px;
+  right: 16px;
+  z-index: 99999;
+  background: rgba(255,255,255,0.98);
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  border-radius: 6px;
+  width: 260px;
+}
+#cses-sorter-panel h4{margin:0 0 8px 0;font-size:14px}
+#cses-sorter-panel label{display:block;margin:6px 0}
+#cses-sorter-panel .row{display:flex;gap:6px;align-items:center}
+#cses-sorter-panel select, #cses-sorter-panel button{font-size:13px}
+.category-label{display:inline-block;margin-left:8px;color:#666;font-size:12px}
+
+/* Slight highlight for moved items */
+.cses-sorted-highlight{animation: cses-fade 1s ease both}
+@keyframes cses-fade{from{background:#ffffcc}to{background:transparent}}
